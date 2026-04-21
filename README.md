@@ -56,6 +56,11 @@ If you are starting with an unfamiliar codebase:
 4. `task-tracker`
 5. `validation-gate`
 
+## Additional Docs
+
+- `README.zh-CN.md` — Chinese overview and usage guide
+- `prompts/one-click-install.zh-CN.md` — copy-ready installation prompts for other agent environments
+
 ## License
 
 MIT
